@@ -1,6 +1,9 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './app/App';
+// Sets light or dark before the first paint.
+import './lib/theme';
+import './styles/tokens.css';
 import './styles/global.css';
 
 const root = document.getElementById('root');

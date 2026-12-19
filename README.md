@@ -28,7 +28,19 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:5173.
+Open http://localhost:3000.
+
+The app calls the backend at `http://localhost:8000/api/v1`. To use another address, copy
+`.env.example` to `.env` and change `VITE_API_URL`. The backend must allow this app's origin (CORS).
+
+## Super admin
+
+The super admin approves new properties. Create the account in the backend folder, then log in here
+with its phone number and password:
+
+```bash
+./venv/bin/python manage.py createsuperuser
+```
 
 ## Check
 
@@ -56,6 +68,5 @@ src/
   features/     one folder per feature
   components/   shared UI
   lib/          shared non-UI code
-  styles/       global styles
-  test/         test helpers
+  styles/       design tokens and global styles
 ```
